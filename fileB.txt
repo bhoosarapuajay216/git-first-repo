@@ -1,1 +1,2 @@
 Initial content
+Working on file B
